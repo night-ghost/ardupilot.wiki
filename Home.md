@@ -33,6 +33,7 @@ Once the firmware is flashed the various parameters can be configured using a GC
 Other then the Ardupilot parameters there are [HAL parameters](https://github.com/night-ghost/ardupilot/wiki/HAL-Parameters) specific for this HAL.
 
 ###  OpenPilot Revolution / RevoMini
+![Revo Ports](http://opwiki.readthedocs.io/en/latest/_images/revo-ports-2.jpg)
 From the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_REVOMINI/boards/revomini_MP32V1F4/1_read_ME.md) for this board:
 
 > I tried to maintain compatibility with the OpenPilot documentation. The main difference - FlexiPort can be Serial and external I2C port is on pins 7&8 of Input port. But this can be changed by HAL_FLEXI_I2C parameter
