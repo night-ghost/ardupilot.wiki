@@ -30,7 +30,7 @@ Once the firmware is flashed the various parameters can be configured using a GC
 
 * [MAVProxy](http://ardupilot.github.io/MAVProxy/html/index.html)
 
-Other then the Ardupilot parameters there are HAL parameters specific for this HAL.
+Other then the Ardupilot parameters there are [HAL parameters](https://github.com/night-ghost/ardupilot/wiki/HAL-Parameters) specific for this HAL.
 
 ###  OpenPilot Revolution / RevoMini
 From the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_REVOMINI/boards/revomini_MP32V1F4/1_read_ME.md) for this board:
