@@ -58,7 +58,21 @@ From the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/librari
 > Green led: GPS state Dark: no fix Blinking: number of blinks shows number of sats minus 6, so if there is 10 sats LED will blink in 4 pulses
 
 ### Airbot F4
-To be done
+This board REQUIRES external Baro and Compass via I2C bus, eg. GY-652 or GY-86.
 
 ### Omnibus F4 V2 Pro
-To be done
+Default connection: Telemetry to UART1 (Serial3 in MP) GPS to UART6 (Serial2) Built-in OSD is Serial5.
+
+This board REQUIRES external Compass via I2C bus.
+
+Built-in OSD can be configured via files in root directory of SD card:
+
+    eeprom.osd for configuration, and
+    font.mcm for fonts (this file will be deleted after flashing)
+
+Also supported connection to built-in OSD with CT from my MinimOSD (https://github.com/night-ghost/minimosd-extra)
+
+    set HAL_CONNECT_COM parameter to 5, then reboot / power cycle
+    USB will be connected to OSD after reboot, supported load/store/fonts in MAVLink mode
+
+OSD will work better when VSYNC out from MAX connected to PC3 (R8 to Vcc).
