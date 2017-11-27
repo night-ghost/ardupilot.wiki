@@ -4,23 +4,7 @@ This is a fork of Ardupilot for OpenPilot Revolution/RevoMini boards and derived
 * Airbot F4 (target revomini_airbot)
 * Omnibus F4 V2 Pro (target revomini_airbotV2)
 
-How to flash:
-
-The firmware file to flash is in latest.zip on https://github.com/night-ghost/ardupilot
-
-OPBL is not supported because of different address of binary, so to flash you have to put the Revo in DFU mode (short the BL pin on board while you plug the USB) and then use dfu-util command:
-
-for Revo/RevoMini boards:
-
-dfu-util -a 0 --dfuse-address 0x08000000 -D /path/to/revomini_MP32V1F4.bin
-
-for AirbotF4 boards:
-
-dfu-util -a 0 --dfuse-address 0x08000000 -D /path/to/revomini_airbot.bin
-
-for AirbotV2 boards:
-
-dfu-util -a 0 --dfuse-address 0x08000000 -D /path/to/revomini_airbotV2.bin 
+How to flash: https://github.com/night-ghost/ardupilot/wiki/Flash-firmware
 
 Once the firmware is flashed the various parameters can be configured using a GCS from the Ardupilot project:
 
