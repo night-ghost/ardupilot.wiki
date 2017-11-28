@@ -26,14 +26,14 @@ Main differences between Revolution and RevoMini are:
 ### RC Input on Revolution
 1. Ground
 2. +5V
-3. NA
-4. NA
+3. NA (PB12, pin 2. Can be used as relay pin)
+4. NA (PB13, pin 3. Can be used as relay pin)
 5. PPM/SBUS/DSM Input 1
-6. PPM/SBUS/DSM Input 2
-7. UART6 TX (SERIAL3 as Ardupilot Parameter)
-8. UART6 RX
-9. SCL external I2C, Tx SoftSerial if I2C moved to FlexiPort
-10. SDA external I2C, Rx SoftSerial if I2C moved to FlexiPort
+6. PPM/SBUS/DSM Input 2                                       or Servo7 - see HAL_SERVO_MASK parameter
+7. UART6 TX (SERIAL3 as Ardupilot Parameter)                  or Servo8
+8. UART6 RX                                                   or Servo9
+9. SCL external I2C, Tx SoftSerial if I2C moved to FlexiPort  or Servo10
+10. SDA external I2C, Rx SoftSerial if I2C moved to FlexiPort or Servo11
 
 ### RC Input on RevoMini
 1. Ground
