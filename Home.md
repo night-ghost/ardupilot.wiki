@@ -30,7 +30,7 @@ Main differences between Revolution and RevoMini are:
 4. NA
 5. PPM/SBUS/DSM Input 1
 6. PPM/SBUS/DSM Input 2
-7. UART6 TX
+7. UART6 TX (SERIAL3 as Ardupilot Parameter)
 8. UART6 RX
 9. SCL external I2C, Tx SoftSerial if I2C moved to FlexiPort
 10. SDA external I2C, Rx SoftSerial if I2C moved to FlexiPort
@@ -40,7 +40,7 @@ Main differences between Revolution and RevoMini are:
 2. +5V
 3. PPM/SBUS/DSM Input 1
 4. PPM/SBUS/DSM Input 2
-5. UART6 TX
+5. UART6 TX (SERIAL3 as Ardupilot Parameter)
 6. UART6 RX
 7. SCL external I2C, Tx SoftSerial if I2C moved to FlexiPort
 8. SDA external I2C, Rx SoftSerial if I2C moved to FlexiPort
