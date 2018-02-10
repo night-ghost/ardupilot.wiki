@@ -45,7 +45,7 @@ Main differences between Revolution and RevoMini are:
 7. SCL external I2C, Tx SoftSerial if I2C moved to FlexiPort
 8. SDA external I2C, Rx SoftSerial if I2C moved to FlexiPort
 
-Other info for this board on the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_REVOMINI/boards/revomini_MP32V1F4/1_read_ME.md) file.
+Other info for this board on the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_REVOMINI/boards/revomini_Revolution/1_read_ME.md) file.
 
 ## Airbot F4
 Info for this board on the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_REVOMINI/boards/revomini_Airbot/1_read_me.md) file.
