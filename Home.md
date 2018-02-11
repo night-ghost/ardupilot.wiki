@@ -48,6 +48,7 @@ Main differences between Revolution and RevoMini are:
 Other info for this board on the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_REVOMINI/boards/revomini_Revolution/1_read_ME.md) file.
 
 ## Airbot F4
+![](https://discuss.ardupilot.org/uploads/default/original/2X/8/85ccda7c0433251084bc2f299a70ef279af5da5f.png)
 Info for this board on the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_REVOMINI/boards/revomini_Airbot/1_read_me.md) file.
 
 ## Omnibus F4 V2 Pro
