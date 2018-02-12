@@ -1,6 +1,6 @@
 # Ardupilot on OpenPilot Revolution
 This is a fork of Ardupilot for OpenPilot Revolution/RevoMini boards and derived family of flight controllers. It contain an HAL written from scratch for the following boards:
-* OpenPilot Revolution / RevoMini (target revomini_MP32V1F4)
+* OpenPilot Revolution / RevoMini (target revomini_Revolution)
 * Airbot F4 (target revomini_airbot)
 * Omnibus F4 V2 Pro (target revomini_airbotV2)
 
