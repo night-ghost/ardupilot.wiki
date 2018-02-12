@@ -50,8 +50,13 @@ Other info for this board on the [Readme](https://github.com/night-ghost/ardupil
 ## Airbot F4
 ![Airbot F4](https://discuss.ardupilot.org/uploads/default/original/2X/8/85ccda7c0433251084bc2f299a70ef279af5da5f.png)
 
-Info for this board on the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_F4Light/boards/revomini_Airbot/1_read_me.md) file.
+After selecting PPM (both via jumper or removing 0 ohm resistor) UART1 is no more used for RC IN and can be used for telemetry (Serial1 on MP settings). Once PPM is selected this pin can be used for RC IN with PPM/SBUS/DSM, the parser in the HAL is able to understand which protocol are you using and to decode it properly.
+
+Other info for this board on the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_F4Light/boards/revomini_Airbot/1_read_me.md) file.
 
 ## Omnibus F4 V2 Pro
 ![Omnibus F4 V2 Pro](https://discuss.ardupilot.org/uploads/default/original/2X/1/13afab1cb745ccd8c8bf8a97c40454ca9a5fcd50.png)
-Info for this board on the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_F4Light/boards/revomini_AirbotV2/1_read_me.md) file.
+
+After selecting PPM (both via jumper or removing 0 ohm resistor) UART1 is no more used for RC IN and can be used for telemetry (Serial1 on MP settings). Once PPM is selected this pin can be used for RC IN with PPM/SBUS/DSM, the parser in the HAL is able to understand which protocol are you using and to decode it properly.
+
+Other info for this board on the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_F4Light/boards/revomini_AirbotV2/1_read_me.md) file.
