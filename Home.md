@@ -45,12 +45,13 @@ Main differences between Revolution and RevoMini are:
 7. SCL external I2C, Tx SoftSerial if I2C moved to FlexiPort
 8. SDA external I2C, Rx SoftSerial if I2C moved to FlexiPort
 
-Other info for this board on the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_REVOMINI/boards/revomini_Revolution/1_read_ME.md) file.
+Other info for this board on the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_F4Light/boards/revomini_Revolution/1_read_ME.md) file.
 
 ## Airbot F4
 ![Airbot F4](https://discuss.ardupilot.org/uploads/default/original/2X/8/85ccda7c0433251084bc2f299a70ef279af5da5f.png)
-Info for this board on the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_REVOMINI/boards/revomini_Airbot/1_read_me.md) file.
+
+Info for this board on the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_F4Light/boards/revomini_Airbot/1_read_me.md) file.
 
 ## Omnibus F4 V2 Pro
 ![Omnibus F4 V2 Pro](https://discuss.ardupilot.org/uploads/default/original/2X/1/13afab1cb745ccd8c8bf8a97c40454ca9a5fcd50.png)
-Info for this board on the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_REVOMINI/boards/revomini_AirbotV2/1_read_me.md) file.
+Info for this board on the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_F4Light/boards/revomini_AirbotV2/1_read_me.md) file.
