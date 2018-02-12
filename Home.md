@@ -3,6 +3,9 @@ This is a fork of Ardupilot for OpenPilot Revolution/RevoMini boards and derived
 * OpenPilot Revolution / RevoMini (target revomini_Revolution)
 * Airbot F4 (target revomini_airbot)
 * Omnibus F4 V2 Pro (target revomini_airbotV2)
+* Omnibus F4 V3 Pro (target revomini_airbotV2, needs parameter change)
+* CL_Racing_F4 (target revo_cl_racing)
+also it can be easily ported to similar boards
 
 How to flash: https://github.com/night-ghost/ardupilot/wiki/Flash-firmware
 
