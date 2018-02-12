@@ -1,4 +1,4 @@
-
+This parameters grouped with prefix HAL_ in old builds and will have prefix BRD_ in new builds
 
     // @Param: MOTOR_LAYOUT
     // @DisplayName: Motor layout scheme
