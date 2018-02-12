@@ -13,9 +13,9 @@ dfu-util -a 0 --dfuse-address 0x08000000 -D /path/to/revomini_Revolution.bin
 ```
 for AirbotF4 boards:
 ```
-dfu-util -a 0 --dfuse-address 0x08000000 -D /path/to/revomini_airbot.bin
+dfu-util -a 0 --dfuse-address 0x08000000 -D /path/to/revomini_Airbot.bin
 ```
 for AirbotV2 boards:
 ```
-dfu-util -a 0 --dfuse-address 0x08000000 -D /path/to/revomini_airbotV2.bin
+dfu-util -a 0 --dfuse-address 0x08000000 -D /path/to/revomini_AirbotV2.bin
 ```
