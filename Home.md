@@ -26,6 +26,14 @@ Main differences between Revolution and RevoMini are:
 * lack of radio link in the RevoMini (anyway this HAL don't use it)
 * Flexi-IO aka RC Input has 10 pin on Revolution and 8 pin on RevoMini
 
+**Main port** -> Serial1 (common use: telemetry)
+
+**Flexi port** -> Serial2 (common use: OSD)
+
+**RC Input port** pin 7,8 (on Revolution) 5,6 (on RevoMini) -> Serial3 (common use: GPS)
+
+**RC Input port** pin 9,10 (on Revolution) 7,8 (on RevoMini) -> SCL, SDA (I2C)
+
 ### RC Input on Revolution
 1. Ground
 2. +5V
