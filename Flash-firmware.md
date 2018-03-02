@@ -9,13 +9,13 @@ At first enter the board to DFU mode.
 Then:
 for Revo/RevoMini boards:
 ```
-dfu-util -a 0 --dfuse-address 0x08000000 -D /path/to/revomini_Revolution.bin
+dfu-util -a 0 --dfuse-address 0x08000000 -D /path/to/f4light_Revolution.bin
 ```
 for AirbotF4 boards:
 ```
-dfu-util -a 0 --dfuse-address 0x08000000 -D /path/to/revomini_Airbot.bin
+dfu-util -a 0 --dfuse-address 0x08000000 -D /path/to/f4light_Airbot.bin
 ```
 for AirbotV2 boards:
 ```
-dfu-util -a 0 --dfuse-address 0x08000000 -D /path/to/revomini_AirbotV2.bin
+dfu-util -a 0 --dfuse-address 0x08000000 -D /path/to/f4light_AirbotV2.bin
 ```
