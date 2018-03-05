@@ -70,8 +70,8 @@ Other info for this board on the [Readme](https://github.com/night-ghost/ardupil
 
 ![Omnibus F4 V3 Pro](https://static.rcgroups.net/forums/attachments/2/4/6/4/9/6/a10769576-114-Omnibusf4v3.jpg)
 
-On the V3 there is a three pad jumper: connect with a solder the central pad with PPM pad and cut (if present) the track on the PCB connecting central pad with SBUS.
+It is recommended to set the jumper in PPM. On the V3 there is a three pad jumper: connect with a solder the central pad with PPM pad and cut (if present) the track on the PCB connecting central pad with SBUS.
 
-After selecting PPM (both via jumper or removing 0 ohm resistor) UART1 is no more used for RC IN and can be used for telemetry (Serial1 on MP settings). Once PPM is selected this pin can be used for RC IN with PPM/SBUS/DSM, the parser in the HAL is able to understand which protocol are you using and to decode it properly.
+After selecting PPM (both via jumper or removing 0 ohm resistor) UART1 is no more used for RC IN and can be used for telemetry (Serial1 on MP settings). **Once PPM is selected this pin can be used for RC IN with PPM/SBUS/DSM**, the parser in the HAL is able to understand which protocol are you using and to decode it properly.
 
 Other info for this board on the [Readme](https://github.com/night-ghost/ardupilot/blob/RevoMini/libraries/AP_HAL_F4Light/boards/f4light_AirbotV2/1_read_me.md) file.
