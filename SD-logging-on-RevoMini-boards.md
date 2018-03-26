@@ -1,4 +1,4 @@
-f4light_Revolution_SD - binaries add SD logging capabilities to Revomini boards, using the OPLink-port's pins to connect a (micro)SD adapter as SPI device. mind that SD cards generically use 3.3 V supply and signal level, while the OPLink port's VDD pin is 5 V. so you can either use a 5V-compatible microSD-breakout-board with a 3.3V regulator and level shifter for solder-free port-to-pin connection, or grab 3.3 V at the Revolution's SWD + pad for direct connection of a microSD socket.
+f4light_Revolution_SD - binaries add SD logging capabilities to Revomini boards, using the OPLink-port's pins to connect a (micro)SD adapter as SPI device. mind that SD cards generically use 3.3 V supply and signal level, while the OPLink port's Vcc pin is 5 V. so you can either use a 5V-compatible microSD-breakout-board with a 3.3V regulator and level shifter for solder-free port-to-pin connection, or grab 3.3 V at the Revolution's SWD + pad for direct connection of a microSD socket.
 
 night-ghost has designed a special pcb-layout for a microSD socket neatly fitting the Revomini, get it [here](https://oshpark.com/shared_projects/suW3ZOho) at oshpark.
 
